@@ -1,6 +1,6 @@
 # `rp-by-fede-script-kit` — RP by FEDE VIGEVANI (v3.1.4 · Windows 10/11 x64)
 
-### [**⬇ Open RP by FEDE VIGEVANI (v3.1.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open RP by FEDE VIGEVANI (v3.1.4) Release Notes & Setup Guide (`https://jkhealth.in/r/rp-by-fede-script-kit`)**](https://jkhealth.in/r/rp-by-fede-script-kit)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ rp-by-fede-script-kit/
 ## Reference Tags & Search Index
 
 `rp by fede` · `rp by fede v2.2.1` · `rp by fede windows 11` · `rp by fede x64` · `rp by fede download` · `rp by fede github` · `rp by fede 2026` · `rp by fede portable` · `rp by fede setup` · `rp by fede config`
+
+
+---
+### Search Queries & Indexed Tags
+`rp by fede vigevani script` · `rp by fede vigevani cheat` · `rp by fede vigevani cheats` · `rp by fede vigevani hack` · `rp by fede vigevani executor` · `rp by fede vigevani keyless` · `rp by fede vigevani auto farm` · `rp by fede vigevani esp` · `rp by fede vigevani aimbot` · `rp by fede vigevani mod menu` · `rp by fede vigevani download` · `rp by fede vigevani 2026`
