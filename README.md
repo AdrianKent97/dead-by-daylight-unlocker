@@ -1,59 +1,24 @@
-# `rp-by-fede-script-kit` — RP by FEDE VIGEVANI (v3.1.4 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ Open RP by FEDE VIGEVANI (v3.1.4) Release Notes & Setup Guide (`https://jkhealth.in/r/rp-by-fede-script-kit`)**](https://jkhealth.in/r/rp-by-fede-script-kit)
+# Dead by Daylight DLC, Prestige & Cosmetic Unlocker (v2.5.4 · Windows 10/11 x64)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+### [**⬇ DOWNLOAD DEAD BY DAYLIGHT DLC, PRESTIGE & COSMETIC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://irna.dataviz.ir/r/dead-by-daylight-unlocker)
 
-![RP by FEDE VIGEVANI](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://irna.dataviz.ir/r/dead-by-daylight-unlocker)](https://irna.dataviz.ir/r/dead-by-daylight-unlocker)**
 
----
-
-## Application Window & Console (`v3.1.4`)
-
-![RP by FEDE VIGEVANI Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`RP by FEDE VIGEVANI` v3.1.4)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/rp_by_fede_script_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Dead by Daylight DLC, Prestige & Cosmetic Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/rp_by_fede_script_kit.json`)
-
-```json
-{
-  "package": "rp-by-fede-script-kit",
-  "target": "RP by FEDE VIGEVANI",
-  "version": "v3.1.4",
-  "arch": "x86_64",
-  "salt": "510dc0"
-}
-```
-
-## Repository Layout
-
-```text
-rp-by-fede-script-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/rp_by_fede_script_kit.json
-├── src/core_510d.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://irna.dataviz.ir/r/dead-by-daylight-unlocker**](https://irna.dataviz.ir/r/dead-by-daylight-unlocker)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`rp by fede` · `rp by fede v2.2.1` · `rp by fede windows 11` · `rp by fede x64` · `rp by fede download` · `rp by fede github` · `rp by fede 2026` · `rp by fede portable` · `rp by fede setup` · `rp by fede config`
-
-
----
 ### Search Queries & Indexed Tags
-`rp by fede vigevani script` · `rp by fede vigevani cheat` · `rp by fede vigevani cheats` · `rp by fede vigevani hack` · `rp by fede vigevani executor` · `rp by fede vigevani keyless` · `rp by fede vigevani auto farm` · `rp by fede vigevani esp` · `rp by fede vigevani aimbot` · `rp by fede vigevani mod menu` · `rp by fede vigevani download` · `rp by fede vigevani 2026`
+`dead by daylight dlc, prestige & cosmetic unlocker cheat` · `dead by daylight dlc, prestige & cosmetic unlocker cheats` · `dead by daylight dlc, prestige & cosmetic unlocker trainer` · `dead by daylight dlc, prestige & cosmetic unlocker hack` · `dead by daylight dlc, prestige & cosmetic unlocker esp` · `dead by daylight dlc, prestige & cosmetic unlocker aimbot` · `dead by daylight dlc, prestige & cosmetic unlocker wallhack` · `dead by daylight dlc, prestige & cosmetic unlocker mod menu` · `dead by daylight dlc, prestige & cosmetic unlocker mod` · `dead by daylight dlc, prestige & cosmetic unlocker script` · `dead by daylight dlc, prestige & cosmetic unlocker free download` · `dead by daylight dlc, prestige & cosmetic unlocker 2026`
